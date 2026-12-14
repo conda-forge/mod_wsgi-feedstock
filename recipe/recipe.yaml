@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mod_wsgi
-  version: "6.1.1"
+  version: "6.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a42d11ba45d2050ab456a474d034e938605ca76386233ef404daa8b0388ca60e
+  sha256: 00cb70d35948a82553e947ea982e3fac2b7f78b6e3b0b6e911ca4e9c41d15902
 
 build:
   number: 0
